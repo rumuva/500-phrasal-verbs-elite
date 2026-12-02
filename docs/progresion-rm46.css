@@ -1,0 +1,10 @@
+[hidden]{display:none!important}
+.rm46-guard{max-width:740px;margin:2rem auto;padding:1.5rem;background:#fff;border:1px solid #d9cbbd;border-radius:16px;color:#253746}
+.rm46-guard a{color:#245b63;text-decoration:underline;font-weight:700}
+[data-rm46-target][aria-disabled=true]{color:#5b514a;cursor:not-allowed;text-decoration:none;display:inline-block}
+.rm46-visual{margin:1.25rem 0 2rem;padding:1rem;border:1px solid #d9cbbd;border-radius:14px;background:#faf7f3}
+.rm46-visual img{display:block;width:100%;height:auto;border-radius:8px}
+.rm46-visual figcaption{font-size:.9rem;color:#36454c;margin-top:.7rem}
+.rm46-visual details{margin-top:.5rem}
+.rm46-visual summary{cursor:pointer;font-weight:700;color:#245b63}
+@media print{.rm46-visual{break-inside:avoid}.rm46-visual details{display:none}}

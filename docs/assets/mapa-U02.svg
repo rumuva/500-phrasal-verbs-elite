@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">Objetos, ropa y salida</title><desc id="desc">Tres grupos: aparatos con turn on y turn off; ropa con put on y take off; salida con go out. En las acepciones separables, el pronombre objeto se coloca entre verbo y partícula.</desc>
+<rect width="1000" height="590" fill="#f8f5f2"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#252b30">
+<text x="45" y="57" font-size="30" font-weight="bold">Acción, objeto y partícula</text>
+<text x="45" y="93" font-size="19">Compara los significados; no es una secuencia obligatoria.</text>
+<g fill="#fff" stroke="#793121" stroke-width="2"><rect x="40" y="125" width="440" height="160" rx="8"/><rect x="520" y="125" width="440" height="160" rx="8"/><rect x="40" y="320" width="440" height="215" rx="8"/><rect x="520" y="320" width="440" height="215" rx="8"/></g>
+<text x="65" y="164" font-size="24" font-weight="bold">Aparatos</text><text x="65" y="202" font-size="22">turn on: encender</text><text x="65" y="238" font-size="22">turn off: apagar</text><text x="65" y="267" font-size="17">Turn the light on. → Turn it on.</text>
+<text x="545" y="164" font-size="24" font-weight="bold">Ropa</text><text x="545" y="202" font-size="22">put on: ponerse</text><text x="545" y="238" font-size="22">take off: quitarse</text><text x="545" y="267" font-size="17">Take your shoes off. → Take them off.</text>
+<text x="65" y="361" font-size="24" font-weight="bold">Sin objeto directo</text><text x="65" y="403" font-size="22">go out: salir</text><text x="65" y="444" font-size="20">We go out for lunch.</text><text x="65" y="480" font-size="20">take off: despegar</text><text x="65" y="516" font-size="20">The plane takes off at noon.</text>
+<text x="545" y="361" font-size="24" font-weight="bold">Pronombre en medio</text><text x="545" y="403" font-size="22">turn + it + on</text><text x="545" y="444" font-size="22">turn + them + off</text><text x="545" y="480" font-size="20">it: un objeto singular</text><text x="545" y="516" font-size="20">them: varios objetos</text>
+<text x="45" y="570" font-size="16">Día 2. Diagrama didáctico original. Rubén Muñoz Valadés.</text>
+</g></svg>

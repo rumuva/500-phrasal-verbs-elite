@@ -1,0 +1,1007 @@
+[
+  {
+    "id": 477,
+    "verb": "turn on",
+    "ipa": "/tɜːn ˈɒn/",
+    "meaning": "encender o activar un aparato; abrir un grifo",
+    "forms": [
+      "turn",
+      "turned",
+      "turned"
+    ],
+    "level": "A1-A2 orientativo, encender",
+    "category": "Rutinas, ropa y aula digital",
+    "day": 2,
+    "class": "Transitivo separable: turn the light on / turn on the light; turn it on.",
+    "use": "Describe la acción de activar. El estado resultante se expresa con be on: The light is on. No equivale necesariamente a iniciar sesión en una aplicación. Otras acepciones, como volverse contra alguien, necesitan su propio contexto.",
+    "error": "No digas turn on it. Di turn it on. No confundas on (encendido) y off (apagado).",
+    "related": "switch on; activate; be on (estado)",
+    "aspect_note": "Las acciones de encender, apagar, ponerse y quitarse suelen ser breves. Los perfectos continuos aquí expresan acciones repetidas durante un periodo. Las negativas con for a full year niegan haber alcanzado esa duración, no necesariamente la acción. En go out, el continuo puede describir salir en ese momento, un hábito temporal o un plan. Future Perfect Continuous es avanzado y poco frecuente: los contextos explícitos lo hacen interpretable; para la comunicación cotidiana suele bastar un tiempo más simple.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "I turn on the classroom lights at eight.",
+          "es": "Enciendo las luces del aula a las ocho."
+        },
+        "negative": {
+          "en": "Leo does not turn on the radio at work.",
+          "es": "Leo no enciende la radio en el trabajo."
+        },
+        "question": {
+          "en": "Do you turn on the projector before class?",
+          "es": "¿Enciendes el proyector antes de clase?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "Ana is turning on the computer.",
+          "es": "Ana está encendiendo el ordenador."
+        },
+        "negative": {
+          "en": "We are not turning on the heating today.",
+          "es": "Hoy no estamos encendiendo la calefacción."
+        },
+        "question": {
+          "en": "Is the technician turning it on now?",
+          "es": "¿Lo está encendiendo ahora el técnico?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "The receptionist has turned on the lights.",
+          "es": "La recepcionista ha encendido las luces."
+        },
+        "negative": {
+          "en": "I have not turned on my phone yet.",
+          "es": "Todavía no he encendido el móvil."
+        },
+        "question": {
+          "en": "Have you turned on the microphone?",
+          "es": "¿Has encendido el micrófono?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "The caretaker has been turning on the heating early all week.",
+          "es": "El conserje lleva toda la semana encendiendo la calefacción temprano."
+        },
+        "negative": {
+          "en": "We have not been turning on the air conditioning lately.",
+          "es": "Últimamente no hemos estado encendiendo el aire acondicionado."
+        },
+        "question": {
+          "en": "Have they been turning on the machines every morning?",
+          "es": "¿Han estado encendiendo las máquinas todas las mañanas?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "Marta turned on the laptop before the interview.",
+          "es": "Marta encendió el portátil antes de la entrevista."
+        },
+        "negative": {
+          "en": "The trainer did not turn on the speakers.",
+          "es": "El formador no encendió los altavoces."
+        },
+        "question": {
+          "en": "Did you turn it on by mistake?",
+          "es": "¿Lo encendiste por error?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "I was turning on the projector when the power failed.",
+          "es": "Estaba encendiendo el proyector cuando se fue la luz."
+        },
+        "negative": {
+          "en": "She was not turning on the oven; she was cleaning it.",
+          "es": "Ella no estaba encendiendo el horno; lo estaba limpiando."
+        },
+        "question": {
+          "en": "Were the technicians turning on the equipment when you arrived?",
+          "es": "¿Estaban encendiendo el equipo los técnicos cuando llegaste?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The assistant had turned on the camera before the call started.",
+          "es": "El ayudante había encendido la cámara antes de que empezara la llamada."
+        },
+        "negative": {
+          "en": "We had not turned on the lights when the visitors arrived.",
+          "es": "No habíamos encendido las luces cuando llegaron las visitas."
+        },
+        "question": {
+          "en": "Had Omar turned it on before the demonstration?",
+          "es": "¿Lo había encendido Omar antes de la demostración?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "Before the timer was installed, I had been turning on the heating manually every day.",
+          "es": "Antes de instalar el temporizador, llevaba un tiempo encendiendo la calefacción manualmente todos los días."
+        },
+        "negative": {
+          "en": "She had not been turning on the radio during lessons before the complaint.",
+          "es": "Antes de la queja, ella no había estado encendiendo la radio durante las clases."
+        },
+        "question": {
+          "en": "Had the staff been turning on the screens early before the schedule changed?",
+          "es": "¿Había estado el personal encendiendo las pantallas temprano antes de que cambiara el horario?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will turn on the fan for you.",
+          "es": "Te encenderé el ventilador."
+        },
+        "negative": {
+          "en": "The supervisor will not turn on the machine without permission.",
+          "es": "El supervisor no encenderá la máquina sin permiso."
+        },
+        "question": {
+          "en": "Will you turn on the light, please?",
+          "es": "¿Encenderás la luz, por favor?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At nine, the technician will be turning on the demonstration screens.",
+          "es": "A las nueve, el técnico estará encendiendo las pantallas de demostración."
+        },
+        "negative": {
+          "en": "At that point, we will not be turning on any new equipment.",
+          "es": "En ese momento no estaremos encendiendo ningún equipo nuevo."
+        },
+        "question": {
+          "en": "Will you be turning on the cameras while I welcome the group?",
+          "es": "¿Estarás encendiendo las cámaras mientras doy la bienvenida al grupo?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the time the learners arrive, I will have turned on the computers.",
+          "es": "Para cuando llegue el alumnado, habré encendido los ordenadores."
+        },
+        "negative": {
+          "en": "By eight, we will not have turned on the heating yet.",
+          "es": "A las ocho todavía no habremos encendido la calefacción."
+        },
+        "question": {
+          "en": "Will the caretaker have turned on the lights by then?",
+          "es": "¿Habrá encendido las luces el conserje para entonces?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By Friday, I will have been turning on the heating manually for a month.",
+          "es": "El viernes llevaré un mes encendiendo la calefacción manualmente."
+        },
+        "negative": {
+          "en": "When the audit starts, we will not have been turning on every screen daily for a full year; we started in March.",
+          "es": "Cuando empiece la auditoría, no llevaremos un año entero encendiendo todas las pantallas a diario; empezamos en marzo."
+        },
+        "question": {
+          "en": "By June, will you have been turning on these machines every morning for six months?",
+          "es": "¿En junio llevarás seis meses encendiendo estas máquinas todas las mañanas?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 476,
+    "verb": "turn off",
+    "ipa": "/tɜːn ˈɒf/",
+    "meaning": "apagar o desactivar; cerrar un grifo; tomar una salida de una carretera",
+    "forms": [
+      "turn",
+      "turned",
+      "turned"
+    ],
+    "level": "A1-A2 orientativo, apagar",
+    "category": "Rutinas, ropa y aula digital",
+    "day": 2,
+    "class": "Transitivo separable al apagar: turn off the light / turn the light off; turn it off. El uso vial puede ser intransitivo: Turn off at the next exit.",
+    "use": "Aprende hoy el sentido de apagar. No todas las acciones digitales se expresan igual: cerrar un documento no es turn off the document. En el contexto adecuado, turn off the camera significa desactivarla.",
+    "error": "No digas turn off them para los ordenadores. Di turn them off. No confundas apagar un aparato con cerrar un archivo.",
+    "related": "switch off; deactivate; shut down (cerrar un sistema de forma ordenada)",
+    "aspect_note": "Las acciones de encender, apagar, ponerse y quitarse suelen ser breves. Los perfectos continuos aquí expresan acciones repetidas durante un periodo. Las negativas con for a full year niegan haber alcanzado esa duración, no necesariamente la acción. En go out, el continuo puede describir salir en ese momento, un hábito temporal o un plan. Future Perfect Continuous es avanzado y poco frecuente: los contextos explícitos lo hacen interpretable; para la comunicación cotidiana suele bastar un tiempo más simple.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "The last teacher turns off the lights.",
+          "es": "El último profesor apaga las luces."
+        },
+        "negative": {
+          "en": "I do not turn off the router during updates.",
+          "es": "No apago el rúter durante las actualizaciones."
+        },
+        "question": {
+          "en": "Does the receptionist turn off the display at six?",
+          "es": "¿Apaga la recepcionista la pantalla a las seis?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "We are turning off the classroom computers.",
+          "es": "Estamos apagando los ordenadores del aula."
+        },
+        "negative": {
+          "en": "The engineer is not turning off the server now.",
+          "es": "El ingeniero no está apagando el servidor ahora."
+        },
+        "question": {
+          "en": "Are you turning it off or restarting it?",
+          "es": "¿Lo estás apagando o reiniciando?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "I have turned off the microphone.",
+          "es": "He apagado el micrófono."
+        },
+        "negative": {
+          "en": "They have not turned off the kitchen lights.",
+          "es": "No han apagado las luces de la cocina."
+        },
+        "question": {
+          "en": "Has Clara turned off the projector?",
+          "es": "¿Ha apagado Clara el proyector?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "The cleaner has been turning off the lights after each session this week.",
+          "es": "Esta semana, la persona de limpieza ha estado apagando las luces después de cada sesión."
+        },
+        "negative": {
+          "en": "We have not been turning off the server at night lately.",
+          "es": "Últimamente no hemos estado apagando el servidor por la noche."
+        },
+        "question": {
+          "en": "Have you been turning off your phone during interviews?",
+          "es": "¿Has estado apagando el móvil durante las entrevistas?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "The customer turned off the tablet.",
+          "es": "El cliente apagó la tableta."
+        },
+        "negative": {
+          "en": "I did not turn off the recording.",
+          "es": "No apagué la grabación."
+        },
+        "question": {
+          "en": "Did the assistant turn them off after class?",
+          "es": "¿Los apagó el ayudante después de clase?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "She was turning off the lights when the phone rang.",
+          "es": "Estaba apagando las luces cuando sonó el teléfono."
+        },
+        "negative": {
+          "en": "I was not turning off the router; I was checking its label.",
+          "es": "No estaba apagando el rúter; estaba comprobando su etiqueta."
+        },
+        "question": {
+          "en": "Were you turning off the oven when I came in?",
+          "es": "¿Estabas apagando el horno cuando entré?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The manager had turned off the alarm before we entered.",
+          "es": "La directora había desactivado la alarma antes de que entráramos."
+        },
+        "negative": {
+          "en": "The team had not turned off the screen when the meeting ended.",
+          "es": "El equipo no había apagado la pantalla cuando terminó la reunión."
+        },
+        "question": {
+          "en": "Had you turned off the camera before that conversation?",
+          "es": "¿Habías apagado la cámara antes de aquella conversación?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "Before the policy changed, Omar had been turning off his workstation at lunchtime for years.",
+          "es": "Antes de que cambiara la norma, Omar llevaba años apagando su equipo a la hora de comer."
+        },
+        "negative": {
+          "en": "We had not been turning off the display after each visit before the new rule.",
+          "es": "Antes de la nueva norma, no habíamos estado apagando la pantalla después de cada visita."
+        },
+        "question": {
+          "en": "Had she been turning off the heating every evening before the timer broke?",
+          "es": "¿Había estado apagando la calefacción todas las tardes antes de que se estropeara el temporizador?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will turn off the light when you finish.",
+          "es": "Apagaré la luz cuando termines."
+        },
+        "negative": {
+          "en": "We will not turn off the system during the exam.",
+          "es": "No apagaremos el sistema durante el examen."
+        },
+        "question": {
+          "en": "Will the technician turn it off safely?",
+          "es": "¿Lo apagará el técnico de forma segura?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At closing time, the staff will be turning off the displays.",
+          "es": "A la hora de cerrar, el personal estará apagando las pantallas."
+        },
+        "negative": {
+          "en": "During your presentation, I will not be turning off any lights.",
+          "es": "Durante tu presentación no estaré apagando ninguna luz."
+        },
+        "question": {
+          "en": "Will you be turning off the computers while we collect the worksheets?",
+          "es": "¿Estarás apagando los ordenadores mientras recogemos las fichas?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By ten tonight, we will have turned off all the classroom equipment.",
+          "es": "Para las diez de esta noche habremos apagado todo el equipo del aula."
+        },
+        "negative": {
+          "en": "By the time the backup finishes, I will not have turned off the server.",
+          "es": "Para cuando termine la copia de seguridad, no habré apagado el servidor."
+        },
+        "question": {
+          "en": "Will you have turned off the cameras before the private meeting begins?",
+          "es": "¿Habrás apagado las cámaras antes de que empiece la reunión privada?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By the end of term, the caretaker will have been turning off those lights by hand for three months.",
+          "es": "Al final del trimestre, el conserje llevará tres meses apagando esas luces manualmente."
+        },
+        "negative": {
+          "en": "By Friday, we will not have been turning off the displays every night for a whole month; we began last week.",
+          "es": "El viernes no llevaremos un mes entero apagando las pantallas todas las noches; empezamos la semana pasada."
+        },
+        "question": {
+          "en": "By December, will you have been turning off the router every night for a year?",
+          "es": "¿En diciembre llevarás un año apagando el rúter todas las noches?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 357,
+    "verb": "put on",
+    "ipa": "/pʊt ˈɒn/",
+    "meaning": "ponerse ropa o accesorios; aplicar maquillaje; ganar peso; organizar un espectáculo",
+    "forms": [
+      "put",
+      "put",
+      "put"
+    ],
+    "level": "A1-A2 orientativo, ropa",
+    "category": "Rutinas, ropa y aula digital",
+    "day": 2,
+    "class": "Transitivo separable: put on your coat / put your coat on; put it on.",
+    "use": "Hoy describe colocarse una prenda o un accesorio. Wear describe llevarlo puesto. I put on my coat es la acción; I wear a coat es llevarlo. Put on weight es ganar peso y no permite insertar un pronombre que sustituya a una prenda inexistente.",
+    "error": "No digas put me a coat para me pongo un abrigo. Di I put on a coat. Con shoes: put them on, no put on them.",
+    "related": "get dressed; wear (estado o hábito de llevar); dress",
+    "aspect_note": "Las acciones de encender, apagar, ponerse y quitarse suelen ser breves. Los perfectos continuos aquí expresan acciones repetidas durante un periodo. Las negativas con for a full year niegan haber alcanzado esa duración, no necesariamente la acción. En go out, el continuo puede describir salir en ese momento, un hábito temporal o un plan. Future Perfect Continuous es avanzado y poco frecuente: los contextos explícitos lo hacen interpretable; para la comunicación cotidiana suele bastar un tiempo más simple.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "I put on a jacket before I leave.",
+          "es": "Me pongo una chaqueta antes de salir."
+        },
+        "negative": {
+          "en": "The tutor does not put on a tie for online lessons.",
+          "es": "El tutor no se pone corbata para las clases online."
+        },
+        "question": {
+          "en": "Does Eva put on her glasses to read?",
+          "es": "¿Se pone Eva las gafas para leer?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The candidate is putting on her coat.",
+          "es": "La candidata se está poniendo el abrigo."
+        },
+        "negative": {
+          "en": "We are not putting on our shoes yet.",
+          "es": "Todavía no nos estamos poniendo los zapatos."
+        },
+        "question": {
+          "en": "Are you putting on your headset?",
+          "es": "¿Te estás poniendo los auriculares con micrófono?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "I have put on my safety glasses.",
+          "es": "Me he puesto las gafas de protección."
+        },
+        "negative": {
+          "en": "He has not put on his jacket yet.",
+          "es": "Él todavía no se ha puesto la chaqueta."
+        },
+        "question": {
+          "en": "Have the visitors put on their badges?",
+          "es": "¿Se han puesto las acreditaciones las visitas?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "She has been putting on a clean apron before each workshop this week.",
+          "es": "Esta semana se ha estado poniendo un delantal limpio antes de cada taller."
+        },
+        "negative": {
+          "en": "I have not been putting on formal clothes for work lately.",
+          "es": "Últimamente no me he estado poniendo ropa formal para trabajar."
+        },
+        "question": {
+          "en": "Have you been putting on sunscreen before going out?",
+          "es": "¿Te has estado poniendo protector solar antes de salir?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "Rubén put on his headset before the webinar.",
+          "es": "Rubén se puso los auriculares con micrófono antes del seminario online."
+        },
+        "negative": {
+          "en": "The applicant did not put on a tie.",
+          "es": "El candidato no se puso corbata."
+        },
+        "question": {
+          "en": "Did you put them on before entering the workshop?",
+          "es": "¿Te los pusiste antes de entrar al taller?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "Ana was putting on her boots when the taxi arrived.",
+          "es": "Ana se estaba poniendo las botas cuando llegó el taxi."
+        },
+        "negative": {
+          "en": "I was not putting on makeup; I was washing my face.",
+          "es": "No me estaba maquillando; me estaba lavando la cara."
+        },
+        "question": {
+          "en": "Were they putting on their coats when you called?",
+          "es": "¿Se estaban poniendo los abrigos cuando llamaste?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The trainees had put on their gloves before the practical task began.",
+          "es": "Los participantes se habían puesto los guantes antes de que empezara la tarea práctica."
+        },
+        "negative": {
+          "en": "I had not put on my glasses when I read the message.",
+          "es": "No me había puesto las gafas cuando leí el mensaje."
+        },
+        "question": {
+          "en": "Had she put on her coat before you offered her a lift?",
+          "es": "¿Se había puesto el abrigo antes de que le ofrecieras llevarla en coche?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "Before the dress code changed, I had been putting on a suit every morning for years.",
+          "es": "Antes de que cambiara el código de vestimenta, llevaba años poniéndome un traje todas las mañanas."
+        },
+        "negative": {
+          "en": "He had not been putting on protective gloves regularly before the training.",
+          "es": "Antes de la formación, él no había estado poniéndose guantes de protección con regularidad."
+        },
+        "question": {
+          "en": "Had you been putting on those boots every day before they started hurting?",
+          "es": "¿Habías estado poniéndote esas botas todos los días antes de que empezaran a hacerte daño?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will put on a warmer coat.",
+          "es": "Me pondré un abrigo más cálido."
+        },
+        "negative": {
+          "en": "We will not put on the headsets until the sound check.",
+          "es": "No nos pondremos los auriculares con micrófono hasta la prueba de sonido."
+        },
+        "question": {
+          "en": "Will you put on your badge, please?",
+          "es": "¿Te pondrás la acreditación, por favor?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At eight, she will be putting on her uniform.",
+          "es": "A las ocho estará poniéndose el uniforme."
+        },
+        "negative": {
+          "en": "When you call, I will not be putting on my shoes; I will already be outside.",
+          "es": "Cuando llames, no estaré poniéndome los zapatos; ya estaré fuera."
+        },
+        "question": {
+          "en": "Will the performers be putting on their costumes while we prepare the room?",
+          "es": "¿Estarán poniéndose el vestuario los artistas mientras preparamos la sala?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the time the workshop starts, everyone will have put on safety glasses.",
+          "es": "Para cuando empiece el taller, todo el mundo se habrá puesto las gafas de protección."
+        },
+        "negative": {
+          "en": "By seven, I will not have put on my work clothes yet.",
+          "es": "A las siete todavía no me habré puesto la ropa de trabajo."
+        },
+        "question": {
+          "en": "Will you have put on your headset before the interview begins?",
+          "es": "¿Te habrás puesto los auriculares con micrófono antes de que empiece la entrevista?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By September, she will have been putting on that uniform every workday for ten years.",
+          "es": "En septiembre llevará diez años poniéndose ese uniforme cada día de trabajo."
+        },
+        "negative": {
+          "en": "By June, I will not have been putting on safety boots daily for a full year; I joined in October.",
+          "es": "En junio no llevaré un año entero poniéndome botas de seguridad a diario; me incorporé en octubre."
+        },
+        "question": {
+          "en": "By Friday, will they have been putting on protective masks each morning for a month?",
+          "es": "¿El viernes llevarán un mes poniéndose mascarillas de protección cada mañana?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 446,
+    "verb": "take off",
+    "ipa": "/teɪk ˈɒf/",
+    "meaning": "quitarse ropa o accesorios; despegar; empezar a tener éxito; tomarse tiempo libre",
+    "forms": [
+      "take",
+      "took",
+      "taken"
+    ],
+    "level": "A1-A2 orientativo, ropa y vuelos",
+    "category": "Rutinas, ropa y aula digital",
+    "day": 2,
+    "class": "Ropa: transitivo separable, take your coat off / take off your coat; take it off. Despegar: intransitivo, The plane takes off.",
+    "use": "Conserva despegar, significado de la fuente, y añade quitarse para contrastar con put on. En el uso de ropa hay objeto; al despegar el avión es el sujeto y no recibe un objeto directo. La pasiva se practica solo en la acepción transitiva.",
+    "error": "No digas the plane takes off it para despegar. Para quitarte unas gafas, usa take them off. El pasado es took, no taked.",
+    "related": "remove (quitar); lift off (despegar); put on (opuesto en ropa)",
+    "aspect_note": "Las acciones de encender, apagar, ponerse y quitarse suelen ser breves. Los perfectos continuos aquí expresan acciones repetidas durante un periodo. Las negativas con for a full year niegan haber alcanzado esa duración, no necesariamente la acción. En go out, el continuo puede describir salir en ese momento, un hábito temporal o un plan. Future Perfect Continuous es avanzado y poco frecuente: los contextos explícitos lo hacen interpretable; para la comunicación cotidiana suele bastar un tiempo más simple.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "I take off my coat when I get home.",
+          "es": "Me quito el abrigo cuando llego a casa."
+        },
+        "negative": {
+          "en": "The trainer does not take off her glasses to read.",
+          "es": "La formadora no se quita las gafas para leer."
+        },
+        "question": {
+          "en": "Do the visitors take off their shoes here?",
+          "es": "¿Se quitan aquí los zapatos las visitas?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The pilot says we are taking off now.",
+          "es": "El piloto dice que estamos despegando ahora."
+        },
+        "negative": {
+          "en": "I am not taking off my gloves yet.",
+          "es": "Todavía no me estoy quitando los guantes."
+        },
+        "question": {
+          "en": "Is the candidate taking off his jacket?",
+          "es": "¿Se está quitando la chaqueta el candidato?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "Our plane has taken off.",
+          "es": "Nuestro avión ha despegado."
+        },
+        "negative": {
+          "en": "I have not taken off my headset yet.",
+          "es": "Todavía no me he quitado los auriculares con micrófono."
+        },
+        "question": {
+          "en": "Has Eva taken off her wet shoes?",
+          "es": "¿Se ha quitado Eva los zapatos mojados?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "The instructor has been taking off his coat at the door all week.",
+          "es": "El instructor lleva toda la semana quitándose el abrigo en la puerta."
+        },
+        "negative": {
+          "en": "They have not been taking off their boots indoors lately.",
+          "es": "Últimamente no se han estado quitando las botas dentro de casa."
+        },
+        "question": {
+          "en": "Have you been taking off your glasses during video calls?",
+          "es": "¿Te has estado quitando las gafas durante las videollamadas?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "The flight took off on time.",
+          "es": "El vuelo despegó a su hora."
+        },
+        "negative": {
+          "en": "Marta did not take off her scarf.",
+          "es": "Marta no se quitó la bufanda."
+        },
+        "question": {
+          "en": "Did you take them off before the demonstration?",
+          "es": "¿Te los quitaste antes de la demostración?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "The aircraft was taking off when we reached the viewing area.",
+          "es": "El avión estaba despegando cuando llegamos a la zona de observación."
+        },
+        "negative": {
+          "en": "She was not taking off her coat; she was fastening it.",
+          "es": "Ella no se estaba quitando el abrigo; se lo estaba abrochando."
+        },
+        "question": {
+          "en": "Were you taking off your headset when the client spoke?",
+          "es": "¿Te estabas quitando los auriculares con micrófono cuando habló el cliente?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The plane had taken off before we reached the airport.",
+          "es": "El avión había despegado antes de que llegáramos al aeropuerto."
+        },
+        "negative": {
+          "en": "We had not taken off our coats when the alarm sounded.",
+          "es": "No nos habíamos quitado los abrigos cuando sonó la alarma."
+        },
+        "question": {
+          "en": "Had he taken off his gloves before touching the keyboard?",
+          "es": "¿Se había quitado los guantes antes de tocar el teclado?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "Planes had been taking off every few minutes before the runway closed.",
+          "es": "Los aviones habían estado despegando cada pocos minutos antes de que cerrara la pista."
+        },
+        "negative": {
+          "en": "Before the reminder, I had not been taking off my outdoor shoes at the door.",
+          "es": "Antes del recordatorio, no había estado quitándome los zapatos de la calle en la puerta."
+        },
+        "question": {
+          "en": "Had the trainees been taking off their goggles too early before you corrected them?",
+          "es": "¿Habían estado quitándose las gafas protectoras demasiado pronto los participantes antes de que los corrigieras?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "The flight will take off at noon.",
+          "es": "El vuelo despegará al mediodía."
+        },
+        "negative": {
+          "en": "I will not take off my headset during the call.",
+          "es": "No me quitaré los auriculares con micrófono durante la llamada."
+        },
+        "question": {
+          "en": "Will you take off your wet coat, please?",
+          "es": "¿Te quitarás el abrigo mojado, por favor?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At midday, our plane will be taking off.",
+          "es": "Al mediodía, nuestro avión estará despegando."
+        },
+        "negative": {
+          "en": "When you arrive, I will not be taking off my shoes; I will be ready to leave.",
+          "es": "Cuando llegues, no estaré quitándome los zapatos; estaré listo para salir."
+        },
+        "question": {
+          "en": "Will the morning flights be taking off while we have breakfast?",
+          "es": "¿Estarán despegando los vuelos de la mañana mientras desayunamos?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the time we land, their flight will have taken off.",
+          "es": "Para cuando aterricemos, su vuelo habrá despegado."
+        },
+        "negative": {
+          "en": "By the first break, I will not have taken off my headset.",
+          "es": "Para la primera pausa, no me habré quitado los auriculares con micrófono."
+        },
+        "question": {
+          "en": "Will everyone have taken off their outdoor shoes before the activity starts?",
+          "es": "¿Se habrá quitado todo el mundo los zapatos de la calle antes de que empiece la actividad?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By Friday, aircraft will have been taking off from the new runway for a week.",
+          "es": "El viernes hará una semana que los aviones despegan desde la pista nueva."
+        },
+        "negative": {
+          "en": "When the inspection starts, planes will not have been taking off from this runway for a full year; it opened in April.",
+          "es": "Cuando empiece la inspección, no hará un año entero que los aviones despegan desde esta pista; se inauguró en abril."
+        },
+        "question": {
+          "en": "By next month, will she have been taking off her boots at the door every day for a year?",
+          "es": "¿El mes que viene llevará un año quitándose las botas en la puerta todos los días?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 234,
+    "verb": "go out",
+    "ipa": "/ɡəʊ ˈaʊt/",
+    "meaning": "salir de casa o de un edificio; salir por ocio; apagarse una luz o un fuego",
+    "forms": [
+      "go",
+      "went",
+      "gone"
+    ],
+    "level": "A1-A2 orientativo, salir",
+    "category": "Rutinas, ropa y aula digital",
+    "day": 2,
+    "class": "Intransitivo en estas acepciones; sin objeto directo que separar. Go out with somebody añade with; no se inserta la persona entre go y out.",
+    "use": "Hoy usa go out para salir. Go out for lunch añade la finalidad. Go out with colleagues puede ser una salida social; go out with somebody también puede significar mantener una relación sentimental según el contexto. Una luz goes out cuando se apaga; una persona turns it off cuando la apaga.",
+    "error": "No digas I go it out para salir. No traduzcas siempre go out with como relación sentimental. El pasado es went out y el participio gone out.",
+    "related": "leave (más general); eat out (comer fuera); stay in (quedarse en casa)",
+    "aspect_note": "Las acciones de encender, apagar, ponerse y quitarse suelen ser breves. Los perfectos continuos aquí expresan acciones repetidas durante un periodo. Las negativas con for a full year niegan haber alcanzado esa duración, no necesariamente la acción. En go out, el continuo puede describir salir en ese momento, un hábito temporal o un plan. Future Perfect Continuous es avanzado y poco frecuente: los contextos explícitos lo hacen interpretable; para la comunicación cotidiana suele bastar un tiempo más simple.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "We go out for lunch on Fridays.",
+          "es": "Salimos a comer los viernes."
+        },
+        "negative": {
+          "en": "I do not go out late on work nights.",
+          "es": "No salgo hasta tarde las noches en que trabajo al día siguiente."
+        },
+        "question": {
+          "en": "Does Luis go out after class?",
+          "es": "¿Sale Luis después de clase?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "I am going out for a walk.",
+          "es": "Estoy saliendo a dar un paseo."
+        },
+        "negative": {
+          "en": "They are not going out tonight.",
+          "es": "Esta noche no van a salir."
+        },
+        "question": {
+          "en": "Are you going out with the team after work?",
+          "es": "¿Vas a salir con el equipo después del trabajo?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "The learners have gone out for a break.",
+          "es": "El alumnado ha salido a descansar."
+        },
+        "negative": {
+          "en": "She has not gone out today.",
+          "es": "Ella no ha salido hoy."
+        },
+        "question": {
+          "en": "Have the guests gone out already?",
+          "es": "¿Han salido ya los huéspedes?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "I have been going out for a short walk every afternoon.",
+          "es": "He estado saliendo a dar un paseo corto todas las tardes."
+        },
+        "negative": {
+          "en": "We have not been going out much lately.",
+          "es": "Últimamente no hemos estado saliendo mucho."
+        },
+        "question": {
+          "en": "Have you been going out for lunch with your colleagues?",
+          "es": "¿Has estado saliendo a comer con tus compañeros?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "Clara went out to buy bread.",
+          "es": "Clara salió a comprar pan."
+        },
+        "negative": {
+          "en": "The sales team did not go out last night.",
+          "es": "El equipo comercial no salió anoche."
+        },
+        "question": {
+          "en": "Did you go out after the webinar?",
+          "es": "¿Saliste después del seminario online?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "We were going out when the delivery arrived.",
+          "es": "Estábamos saliendo cuando llegó el reparto."
+        },
+        "negative": {
+          "en": "I was not going out; I was opening the door for a neighbour.",
+          "es": "No estaba saliendo; estaba abriendo la puerta a un vecino."
+        },
+        "question": {
+          "en": "Were the trainees going out when the tutor called them?",
+          "es": "¿Estaban saliendo los participantes cuando los llamó el tutor?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The director had gone out before I called.",
+          "es": "La directora había salido antes de que yo llamara."
+        },
+        "negative": {
+          "en": "They had not gone out when the rain started.",
+          "es": "No habían salido cuando empezó a llover."
+        },
+        "question": {
+          "en": "Had you gone out before the client arrived?",
+          "es": "¿Habías salido antes de que llegara el cliente?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "Before I changed jobs, I had been going out for lunch with that team for years.",
+          "es": "Antes de cambiar de trabajo, llevaba años saliendo a comer con aquel equipo."
+        },
+        "negative": {
+          "en": "She had not been going out much before the course began.",
+          "es": "Ella no había estado saliendo mucho antes de que empezara el curso."
+        },
+        "question": {
+          "en": "Had they been going out for a walk every day before the holiday?",
+          "es": "¿Habían estado saliendo a pasear todos los días antes de las vacaciones?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will go out after I finish this report.",
+          "es": "Saldré después de terminar este informe."
+        },
+        "negative": {
+          "en": "We will not go out if the storm continues.",
+          "es": "No saldremos si continúa la tormenta."
+        },
+        "question": {
+          "en": "Will you go out for lunch with us tomorrow?",
+          "es": "¿Saldrás a comer con nosotros mañana?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At one, the trainees will be going out for their lunch break.",
+          "es": "A la una, los participantes estarán saliendo para la pausa de la comida."
+        },
+        "negative": {
+          "en": "At eight tonight, I will not be going out; I will be teaching online.",
+          "es": "A las ocho de esta noche no estaré saliendo; estaré dando clase online."
+        },
+        "question": {
+          "en": "Will you be going out when the courier arrives?",
+          "es": "¿Estarás saliendo cuando llegue el mensajero?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the time you call, I will have gone out.",
+          "es": "Para cuando llames, habré salido."
+        },
+        "negative": {
+          "en": "By noon, the group will not have gone out yet.",
+          "es": "Al mediodía, el grupo todavía no habrá salido."
+        },
+        "question": {
+          "en": "Will Ana have gone out before the meeting starts?",
+          "es": "¿Habrá salido Ana antes de que empiece la reunión?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By May, we will have been going out for a walk every morning for six months.",
+          "es": "En mayo llevaremos seis meses saliendo a pasear todas las mañanas."
+        },
+        "negative": {
+          "en": "By Friday, I will not have been going out for lunch with the team for a full month; I joined last week.",
+          "es": "El viernes no llevaré un mes entero saliendo a comer con el equipo; me incorporé la semana pasada."
+        },
+        "question": {
+          "en": "By summer, will you have been going out for a walk every evening for a year?",
+          "es": "¿En verano llevarás un año saliendo a pasear todas las tardes?"
+        }
+      }
+    ]
+  }
+]

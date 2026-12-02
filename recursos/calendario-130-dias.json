@@ -10,20 +10,14 @@
     ],
     "reviews": [
       {
-        "id": 482,
-        "verb": "wake up",
+        "id": 47,
+        "verb": "come in",
         "learned": 1,
         "lag": 0
       },
       {
         "id": 214,
         "verb": "get up",
-        "learned": 1,
-        "lag": 0
-      },
-      {
-        "id": 47,
-        "verb": "come in",
         "learned": 1,
         "lag": 0
       },
@@ -38,36 +32,36 @@
         "verb": "stand up",
         "learned": 1,
         "lag": 0
+      },
+      {
+        "id": 482,
+        "verb": "wake up",
+        "learned": 1,
+        "lag": 0
       }
     ],
     "minutes": 45,
-    "status": "redactado"
+    "status": "redactado; revisión independiente pendiente"
   },
   {
     "day": 2,
     "new": [
-      1,
-      2,
-      3,
-      4,
-      5
+      477,
+      476,
+      357,
+      446,
+      234
     ],
     "reviews": [
       {
-        "id": 482,
-        "verb": "wake up",
+        "id": 47,
+        "verb": "come in",
         "learned": 1,
         "lag": 1
       },
       {
         "id": 214,
         "verb": "get up",
-        "learned": 1,
-        "lag": 1
-      },
-      {
-        "id": 47,
-        "verb": "come in",
         "learned": 1,
         "lag": 1
       },
@@ -84,38 +78,44 @@
         "lag": 1
       },
       {
-        "id": 1,
-        "verb": "act up",
+        "id": 482,
+        "verb": "wake up",
+        "learned": 1,
+        "lag": 1
+      },
+      {
+        "id": 234,
+        "verb": "go out",
         "learned": 2,
         "lag": 0
       },
       {
-        "id": 2,
-        "verb": "add on",
+        "id": 357,
+        "verb": "put on",
         "learned": 2,
         "lag": 0
       },
       {
-        "id": 3,
-        "verb": "add up",
+        "id": 446,
+        "verb": "take off",
         "learned": 2,
         "lag": 0
       },
       {
-        "id": 4,
-        "verb": "ask around",
+        "id": 476,
+        "verb": "turn off",
         "learned": 2,
         "lag": 0
       },
       {
-        "id": 5,
-        "verb": "ask out",
+        "id": 477,
+        "verb": "turn on",
         "learned": 2,
         "lag": 0
       }
     ],
     "minutes": 45,
-    "status": "programado; sesión no redactada"
+    "status": "redactado; revisión independiente pendiente"
   },
   {
     "day": 3,
@@ -128,32 +128,32 @@
     ],
     "reviews": [
       {
-        "id": 1,
-        "verb": "act up",
+        "id": 234,
+        "verb": "go out",
         "learned": 2,
         "lag": 1
       },
       {
-        "id": 2,
-        "verb": "add on",
+        "id": 357,
+        "verb": "put on",
         "learned": 2,
         "lag": 1
       },
       {
-        "id": 3,
-        "verb": "add up",
+        "id": 446,
+        "verb": "take off",
         "learned": 2,
         "lag": 1
       },
       {
-        "id": 4,
-        "verb": "ask around",
+        "id": 476,
+        "verb": "turn off",
         "learned": 2,
         "lag": 1
       },
       {
-        "id": 5,
-        "verb": "ask out",
+        "id": 477,
+        "verb": "turn on",
         "learned": 2,
         "lag": 1
       },
@@ -202,20 +202,14 @@
     ],
     "reviews": [
       {
-        "id": 482,
-        "verb": "wake up",
+        "id": 47,
+        "verb": "come in",
         "learned": 1,
         "lag": 3
       },
       {
         "id": 214,
         "verb": "get up",
-        "learned": 1,
-        "lag": 3
-      },
-      {
-        "id": 47,
-        "verb": "come in",
         "learned": 1,
         "lag": 3
       },
@@ -228,6 +222,12 @@
       {
         "id": 423,
         "verb": "stand up",
+        "learned": 1,
+        "lag": 3
+      },
+      {
+        "id": 482,
+        "verb": "wake up",
         "learned": 1,
         "lag": 3
       },
@@ -306,32 +306,32 @@
     ],
     "reviews": [
       {
-        "id": 1,
-        "verb": "act up",
+        "id": 234,
+        "verb": "go out",
         "learned": 2,
         "lag": 3
       },
       {
-        "id": 2,
-        "verb": "add on",
+        "id": 357,
+        "verb": "put on",
         "learned": 2,
         "lag": 3
       },
       {
-        "id": 3,
-        "verb": "add up",
+        "id": 446,
+        "verb": "take off",
         "learned": 2,
         "lag": 3
       },
       {
-        "id": 4,
-        "verb": "ask around",
+        "id": 476,
+        "verb": "turn off",
         "learned": 2,
         "lag": 3
       },
       {
-        "id": 5,
-        "verb": "ask out",
+        "id": 477,
+        "verb": "turn on",
         "learned": 2,
         "lag": 3
       },
@@ -618,20 +618,14 @@
     ],
     "reviews": [
       {
-        "id": 482,
-        "verb": "wake up",
+        "id": 47,
+        "verb": "come in",
         "learned": 1,
         "lag": 7
       },
       {
         "id": 214,
         "verb": "get up",
-        "learned": 1,
-        "lag": 7
-      },
-      {
-        "id": 47,
-        "verb": "come in",
         "learned": 1,
         "lag": 7
       },
@@ -644,6 +638,12 @@
       {
         "id": 423,
         "verb": "stand up",
+        "learned": 1,
+        "lag": 7
+      },
+      {
+        "id": 482,
+        "verb": "wake up",
         "learned": 1,
         "lag": 7
       },
@@ -752,32 +752,32 @@
     ],
     "reviews": [
       {
-        "id": 1,
-        "verb": "act up",
+        "id": 234,
+        "verb": "go out",
         "learned": 2,
         "lag": 7
       },
       {
-        "id": 2,
-        "verb": "add on",
+        "id": 357,
+        "verb": "put on",
         "learned": 2,
         "lag": 7
       },
       {
-        "id": 3,
-        "verb": "add up",
+        "id": 446,
+        "verb": "take off",
         "learned": 2,
         "lag": 7
       },
       {
-        "id": 4,
-        "verb": "ask around",
+        "id": 476,
+        "verb": "turn off",
         "learned": 2,
         "lag": 7
       },
       {
-        "id": 5,
-        "verb": "ask out",
+        "id": 477,
+        "verb": "turn on",
         "learned": 2,
         "lag": 7
       },
@@ -1556,20 +1556,14 @@
     ],
     "reviews": [
       {
-        "id": 482,
-        "verb": "wake up",
+        "id": 47,
+        "verb": "come in",
         "learned": 1,
         "lag": 14
       },
       {
         "id": 214,
         "verb": "get up",
-        "learned": 1,
-        "lag": 14
-      },
-      {
-        "id": 47,
-        "verb": "come in",
         "learned": 1,
         "lag": 14
       },
@@ -1582,6 +1576,12 @@
       {
         "id": 423,
         "verb": "stand up",
+        "learned": 1,
+        "lag": 14
+      },
+      {
+        "id": 482,
+        "verb": "wake up",
         "learned": 1,
         "lag": 14
       },
@@ -1720,32 +1720,32 @@
     ],
     "reviews": [
       {
-        "id": 1,
-        "verb": "act up",
+        "id": 234,
+        "verb": "go out",
         "learned": 2,
         "lag": 14
       },
       {
-        "id": 2,
-        "verb": "add on",
+        "id": 357,
+        "verb": "put on",
         "learned": 2,
         "lag": 14
       },
       {
-        "id": 3,
-        "verb": "add up",
+        "id": 446,
+        "verb": "take off",
         "learned": 2,
         "lag": 14
       },
       {
-        "id": 4,
-        "verb": "ask around",
+        "id": 476,
+        "verb": "turn off",
         "learned": 2,
         "lag": 14
       },
       {
-        "id": 5,
-        "verb": "ask out",
+        "id": 477,
+        "verb": "turn on",
         "learned": 2,
         "lag": 14
       },
@@ -4180,20 +4180,14 @@
     ],
     "reviews": [
       {
-        "id": 482,
-        "verb": "wake up",
+        "id": 47,
+        "verb": "come in",
         "learned": 1,
         "lag": 30
       },
       {
         "id": 214,
         "verb": "get up",
-        "learned": 1,
-        "lag": 30
-      },
-      {
-        "id": 47,
-        "verb": "come in",
         "learned": 1,
         "lag": 30
       },
@@ -4206,6 +4200,12 @@
       {
         "id": 423,
         "verb": "stand up",
+        "learned": 1,
+        "lag": 30
+      },
+      {
+        "id": 482,
+        "verb": "wake up",
         "learned": 1,
         "lag": 30
       },
@@ -4374,32 +4374,32 @@
     ],
     "reviews": [
       {
-        "id": 1,
-        "verb": "act up",
+        "id": 234,
+        "verb": "go out",
         "learned": 2,
         "lag": 30
       },
       {
-        "id": 2,
-        "verb": "add on",
+        "id": 357,
+        "verb": "put on",
         "learned": 2,
         "lag": 30
       },
       {
-        "id": 3,
-        "verb": "add up",
+        "id": 446,
+        "verb": "take off",
         "learned": 2,
         "lag": 30
       },
       {
-        "id": 4,
-        "verb": "ask around",
+        "id": 476,
+        "verb": "turn off",
         "learned": 2,
         "lag": 30
       },
       {
-        "id": 5,
-        "verb": "ask out",
+        "id": 477,
+        "verb": "turn on",
         "learned": 2,
         "lag": 30
       },
@@ -7471,7 +7471,7 @@
     "day": 48,
     "new": [
       233,
-      234,
+      5,
       235,
       236,
       237
@@ -7628,14 +7628,14 @@
         "lag": 1
       },
       {
-        "id": 233,
-        "verb": "go on",
+        "id": 5,
+        "verb": "ask out",
         "learned": 48,
         "lag": 0
       },
       {
-        "id": 234,
-        "verb": "go out",
+        "id": 233,
+        "verb": "go on",
         "learned": 48,
         "lag": 0
       },
@@ -7792,14 +7792,14 @@
         "lag": 3
       },
       {
-        "id": 233,
-        "verb": "go on",
+        "id": 5,
+        "verb": "ask out",
         "learned": 48,
         "lag": 1
       },
       {
-        "id": 234,
-        "verb": "go out",
+        "id": 233,
+        "verb": "go on",
         "learned": 48,
         "lag": 1
       },
@@ -8150,14 +8150,14 @@
         "lag": 7
       },
       {
-        "id": 233,
-        "verb": "go on",
+        "id": 5,
+        "verb": "ask out",
         "learned": 48,
         "lag": 3
       },
       {
-        "id": 234,
-        "verb": "go out",
+        "id": 233,
+        "verb": "go on",
         "learned": 48,
         "lag": 3
       },
@@ -8896,14 +8896,14 @@
         "lag": 14
       },
       {
-        "id": 233,
-        "verb": "go on",
+        "id": 5,
+        "verb": "ask out",
         "learned": 48,
         "lag": 7
       },
       {
-        "id": 234,
-        "verb": "go out",
+        "id": 233,
+        "verb": "go on",
         "learned": 48,
         "lag": 7
       },
@@ -10224,14 +10224,14 @@
         "lag": 30
       },
       {
-        "id": 233,
-        "verb": "go on",
+        "id": 5,
+        "verb": "ask out",
         "learned": 48,
         "lag": 14
       },
       {
-        "id": 234,
-        "verb": "go out",
+        "id": 233,
+        "verb": "go on",
         "learned": 48,
         "lag": 14
       },
@@ -12130,7 +12130,7 @@
       354,
       355,
       356,
-      357
+      3
     ],
     "reviews": [
       {
@@ -12284,6 +12284,12 @@
         "lag": 1
       },
       {
+        "id": 3,
+        "verb": "add up",
+        "learned": 72,
+        "lag": 0
+      },
+      {
         "id": 353,
         "verb": "put back",
         "learned": 72,
@@ -12304,12 +12310,6 @@
       {
         "id": 356,
         "verb": "put off",
-        "learned": 72,
-        "lag": 0
-      },
-      {
-        "id": 357,
-        "verb": "put on",
         "learned": 72,
         "lag": 0
       }
@@ -12448,6 +12448,12 @@
         "lag": 3
       },
       {
+        "id": 3,
+        "verb": "add up",
+        "learned": 72,
+        "lag": 1
+      },
+      {
         "id": 353,
         "verb": "put back",
         "learned": 72,
@@ -12468,12 +12474,6 @@
       {
         "id": 356,
         "verb": "put off",
-        "learned": 72,
-        "lag": 1
-      },
-      {
-        "id": 357,
-        "verb": "put on",
         "learned": 72,
         "lag": 1
       },
@@ -12806,6 +12806,12 @@
         "lag": 7
       },
       {
+        "id": 3,
+        "verb": "add up",
+        "learned": 72,
+        "lag": 3
+      },
+      {
         "id": 353,
         "verb": "put back",
         "learned": 72,
@@ -12826,12 +12832,6 @@
       {
         "id": 356,
         "verb": "put off",
-        "learned": 72,
-        "lag": 3
-      },
-      {
-        "id": 357,
-        "verb": "put on",
         "learned": 72,
         "lag": 3
       },
@@ -13298,14 +13298,14 @@
     ],
     "reviews": [
       {
-        "id": 233,
-        "verb": "go on",
+        "id": 5,
+        "verb": "ask out",
         "learned": 48,
         "lag": 30
       },
       {
-        "id": 234,
-        "verb": "go out",
+        "id": 233,
+        "verb": "go on",
         "learned": 48,
         "lag": 30
       },
@@ -13552,6 +13552,12 @@
         "lag": 14
       },
       {
+        "id": 3,
+        "verb": "add up",
+        "learned": 72,
+        "lag": 7
+      },
+      {
         "id": 353,
         "verb": "put back",
         "learned": 72,
@@ -13572,12 +13578,6 @@
       {
         "id": 356,
         "verb": "put off",
-        "learned": 72,
-        "lag": 7
-      },
-      {
-        "id": 357,
-        "verb": "put on",
         "learned": 72,
         "lag": 7
       },
@@ -14880,6 +14880,12 @@
         "lag": 30
       },
       {
+        "id": 3,
+        "verb": "add up",
+        "learned": 72,
+        "lag": 14
+      },
+      {
         "id": 353,
         "verb": "put back",
         "learned": 72,
@@ -14900,12 +14906,6 @@
       {
         "id": 356,
         "verb": "put off",
-        "learned": 72,
-        "lag": 14
-      },
-      {
-        "id": 357,
-        "verb": "put on",
         "learned": 72,
         "lag": 14
       },
@@ -15619,7 +15619,7 @@
     "day": 90,
     "new": [
       445,
-      446,
+      4,
       447,
       448,
       449
@@ -15776,14 +15776,14 @@
         "lag": 1
       },
       {
-        "id": 445,
-        "verb": "take in",
+        "id": 4,
+        "verb": "ask around",
         "learned": 90,
         "lag": 0
       },
       {
-        "id": 446,
-        "verb": "take off",
+        "id": 445,
+        "verb": "take in",
         "learned": 90,
         "lag": 0
       },
@@ -15940,14 +15940,14 @@
         "lag": 3
       },
       {
-        "id": 445,
-        "verb": "take in",
+        "id": 4,
+        "verb": "ask around",
         "learned": 90,
         "lag": 1
       },
       {
-        "id": 446,
-        "verb": "take off",
+        "id": 445,
+        "verb": "take in",
         "learned": 90,
         "lag": 1
       },
@@ -16298,14 +16298,14 @@
         "lag": 7
       },
       {
-        "id": 445,
-        "verb": "take in",
+        "id": 4,
+        "verb": "ask around",
         "learned": 90,
         "lag": 3
       },
       {
-        "id": 446,
-        "verb": "take off",
+        "id": 445,
+        "verb": "take in",
         "learned": 90,
         "lag": 3
       },
@@ -16783,8 +16783,8 @@
     "day": 96,
     "new": [
       475,
-      476,
-      477,
+      2,
+      1,
       478,
       479
     ],
@@ -16940,20 +16940,20 @@
         "lag": 1
       },
       {
+        "id": 1,
+        "verb": "act up",
+        "learned": 96,
+        "lag": 0
+      },
+      {
+        "id": 2,
+        "verb": "add on",
+        "learned": 96,
+        "lag": 0
+      },
+      {
         "id": 475,
         "verb": "turn into",
-        "learned": 96,
-        "lag": 0
-      },
-      {
-        "id": 476,
-        "verb": "turn off",
-        "learned": 96,
-        "lag": 0
-      },
-      {
-        "id": 477,
-        "verb": "turn on",
         "learned": 96,
         "lag": 0
       },
@@ -17044,14 +17044,14 @@
         "lag": 14
       },
       {
-        "id": 445,
-        "verb": "take in",
+        "id": 4,
+        "verb": "ask around",
         "learned": 90,
         "lag": 7
       },
       {
-        "id": 446,
-        "verb": "take off",
+        "id": 445,
+        "verb": "take in",
         "learned": 90,
         "lag": 7
       },
@@ -17104,20 +17104,20 @@
         "lag": 3
       },
       {
+        "id": 1,
+        "verb": "act up",
+        "learned": 96,
+        "lag": 1
+      },
+      {
+        "id": 2,
+        "verb": "add on",
+        "learned": 96,
+        "lag": 1
+      },
+      {
         "id": 475,
         "verb": "turn into",
-        "learned": 96,
-        "lag": 1
-      },
-      {
-        "id": 476,
-        "verb": "turn off",
-        "learned": 96,
-        "lag": 1
-      },
-      {
-        "id": 477,
-        "verb": "turn on",
         "learned": 96,
         "lag": 1
       },
@@ -17462,20 +17462,20 @@
         "lag": 7
       },
       {
+        "id": 1,
+        "verb": "act up",
+        "learned": 96,
+        "lag": 3
+      },
+      {
+        "id": 2,
+        "verb": "add on",
+        "learned": 96,
+        "lag": 3
+      },
+      {
         "id": 475,
         "verb": "turn into",
-        "learned": 96,
-        "lag": 3
-      },
-      {
-        "id": 476,
-        "verb": "turn off",
-        "learned": 96,
-        "lag": 3
-      },
-      {
-        "id": 477,
-        "verb": "turn on",
         "learned": 96,
         "lag": 3
       },
@@ -17912,6 +17912,12 @@
     "new": [],
     "reviews": [
       {
+        "id": 3,
+        "verb": "add up",
+        "learned": 72,
+        "lag": 30
+      },
+      {
         "id": 353,
         "verb": "put back",
         "learned": 72,
@@ -17932,12 +17938,6 @@
       {
         "id": 356,
         "verb": "put off",
-        "learned": 72,
-        "lag": 30
-      },
-      {
-        "id": 357,
-        "verb": "put on",
         "learned": 72,
         "lag": 30
       },
@@ -18100,20 +18100,20 @@
         "lag": 14
       },
       {
+        "id": 1,
+        "verb": "act up",
+        "learned": 96,
+        "lag": 7
+      },
+      {
+        "id": 2,
+        "verb": "add on",
+        "learned": 96,
+        "lag": 7
+      },
+      {
         "id": 475,
         "verb": "turn into",
-        "learned": 96,
-        "lag": 7
-      },
-      {
-        "id": 476,
-        "verb": "turn off",
-        "learned": 96,
-        "lag": 7
-      },
-      {
-        "id": 477,
-        "verb": "turn on",
         "learned": 96,
         "lag": 7
       },
@@ -18198,14 +18198,14 @@
         "lag": 30
       },
       {
-        "id": 445,
-        "verb": "take in",
+        "id": 4,
+        "verb": "ask around",
         "learned": 90,
         "lag": 14
       },
       {
-        "id": 446,
-        "verb": "take off",
+        "id": 445,
+        "verb": "take in",
         "learned": 90,
         "lag": 14
       },
@@ -18726,20 +18726,20 @@
         "lag": 30
       },
       {
+        "id": 1,
+        "verb": "act up",
+        "learned": 96,
+        "lag": 14
+      },
+      {
+        "id": 2,
+        "verb": "add on",
+        "learned": 96,
+        "lag": 14
+      },
+      {
         "id": 475,
         "verb": "turn into",
-        "learned": 96,
-        "lag": 14
-      },
-      {
-        "id": 476,
-        "verb": "turn off",
-        "learned": 96,
-        "lag": 14
-      },
-      {
-        "id": 477,
-        "verb": "turn on",
         "learned": 96,
         "lag": 14
       },
@@ -19226,14 +19226,14 @@
     "new": [],
     "reviews": [
       {
-        "id": 445,
-        "verb": "take in",
+        "id": 4,
+        "verb": "ask around",
         "learned": 90,
         "lag": 30
       },
       {
-        "id": 446,
-        "verb": "take off",
+        "id": 445,
+        "verb": "take in",
         "learned": 90,
         "lag": 30
       },
@@ -19454,20 +19454,20 @@
     "new": [],
     "reviews": [
       {
+        "id": 1,
+        "verb": "act up",
+        "learned": 96,
+        "lag": 30
+      },
+      {
+        "id": 2,
+        "verb": "add on",
+        "learned": 96,
+        "lag": 30
+      },
+      {
         "id": 475,
         "verb": "turn into",
-        "learned": 96,
-        "lag": 30
-      },
-      {
-        "id": 476,
-        "verb": "turn off",
-        "learned": 96,
-        "lag": 30
-      },
-      {
-        "id": 477,
-        "verb": "turn on",
         "learned": 96,
         "lag": 30
       },

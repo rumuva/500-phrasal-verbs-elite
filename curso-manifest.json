@@ -71,7 +71,7 @@
     },
     {
       "id": "U02",
-      "titulo": "Día 2: act up, add on, add up, ask around, ask out",
+      "titulo": "Día 2: turn on, turn off, put on, take off, go out",
       "minutos": 45,
       "sesiones": [
         {
@@ -81,8 +81,54 @@
           "evaluacion": 5
         }
       ],
-      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 2.",
-      "preguntas": []
+      "objetivo": "Dar instrucciones sobre aparatos y ropa, situar it/them correctamente y distinguir quitarse de despegar.",
+      "preguntas": [
+        {
+          "enunciado": "Sustituye the projector por it: Turn on the projector.",
+          "opciones": [
+            "Turn on it.",
+            "Turn it on.",
+            "It turn on."
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Quieres decir «Eva se pone el abrigo a las ocho». Elige la opción correcta.",
+          "opciones": [
+            "Eva puts on her coat at eight.",
+            "Eva put on her coat at eight every day.",
+            "Eva puts off her coat at eight."
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "El avión despega a mediodía. Completa: The plane ___ at noon.",
+          "opciones": [
+            "takes it off",
+            "takes off it",
+            "takes off"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "Elige la pregunta correcta para saber si Leo se quita las gafas.",
+          "opciones": [
+            "Does Leo takes off his glasses?",
+            "Does Leo take off his glasses?",
+            "Do Leo take off his glasses?"
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Relaciona correctamente una acción y un estado.",
+          "opciones": [
+            "Turn off the light = la luz se apaga sola.",
+            "Put on a coat = llevarlo puesto, sin acción de colocarlo.",
+            "I put on my coat = me lo pongo; I wear a coat = lo llevo puesto."
+          ],
+          "correcta": 2
+        }
+      ]
     },
     {
       "id": "U03",
@@ -761,7 +807,7 @@
     },
     {
       "id": "U48",
-      "titulo": "Día 48: go on, go out, go over, go through, go under",
+      "titulo": "Día 48: go on, ask out, go over, go through, go under",
       "minutos": 45,
       "sesiones": [
         {
@@ -1121,7 +1167,7 @@
     },
     {
       "id": "U72",
-      "titulo": "Día 72: put back, put down, put forward, put off, put on",
+      "titulo": "Día 72: put back, put down, put forward, put off, add up",
       "minutos": 45,
       "sesiones": [
         {
@@ -1391,7 +1437,7 @@
     },
     {
       "id": "U90",
-      "titulo": "Día 90: take in, take off, take on, take out, take over",
+      "titulo": "Día 90: take in, ask around, take on, take out, take over",
       "minutos": 45,
       "sesiones": [
         {
@@ -1481,7 +1527,7 @@
     },
     {
       "id": "U96",
-      "titulo": "Día 96: turn into, turn off, turn on, turn out, turn over",
+      "titulo": "Día 96: turn into, add on, act up, turn out, turn over",
       "minutos": 45,
       "sesiones": [
         {
