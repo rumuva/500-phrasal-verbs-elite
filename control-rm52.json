@@ -68,6 +68,40 @@
           3
         ]
       }
+    },
+    "U03": {
+      "autoevaluacion": [
+        5
+      ],
+      "evaluacion_final": [
+        0
+      ],
+      "actividades": {
+        "Actividad individual": [
+          3
+        ],
+        "Actividad grupal": [
+          3
+        ],
+        "Caso profesional": [
+          2
+        ],
+        "Simulación": [
+          3
+        ],
+        "Reto": [
+          2
+        ],
+        "Refuerzo": [
+          2
+        ],
+        "Asociación de glosario": [
+          2
+        ],
+        "Repaso": [
+          3
+        ]
+      }
     }
   }
 }

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 6,
+    "verb": "back away",
+    "day": 3,
+    "ipa": "/bæk əˈweɪ/",
+    "meaning": "retroceder o apartarse; distanciarse de una propuesta",
+    "forms": [
+      "back",
+      "backed",
+      "backed"
+    ],
+    "level": "B1 orientativo según acepción",
+    "category": "Movimiento, negociación y trabajo",
+    "use": "The photographer backs away from the screen. La fotógrafa retrocede para alejarse de la pantalla. Puede dar pasos hacia atrás sin abandonar el lugar.",
+    "error": "No insertes it entre back y away para decir alejarse de algo. Usa back away from it.",
+    "related": "step back; withdraw from",
+    "class": "Intransitivo. From introduce aquello de lo que te apartas.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "I back away when the dog growls.",
+          "es": "Retrocedo cuando el perro gruñe."
+        },
+        "negative": {
+          "en": "The guide doesn't back away from the screen.",
+          "es": "La guía no se aparta de la pantalla."
+        },
+        "question": {
+          "en": "Do visitors back away when the gate opens?",
+          "es": "¿Retroceden los visitantes cuando se abre la verja?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The photographer is backing away to get us all in the picture.",
+          "es": "La fotógrafa está retrocediendo para que salgamos todos en la foto."
+        },
+        "negative": {
+          "en": "I'm not backing away from you.",
+          "es": "No me estoy apartando de ti."
+        },
+        "question": {
+          "en": "Is the child backing away from the waves?",
+          "es": "¿Se está alejando el niño de las olas?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "The crowd has backed away from the entrance.",
+          "es": "La gente se ha apartado de la entrada."
+        },
+        "negative": {
+          "en": "We haven't backed away from our proposal.",
+          "es": "No nos hemos distanciado de nuestra propuesta."
+        },
+        "question": {
+          "en": "Has the horse backed away from the fence?",
+          "es": "¿Se ha apartado el caballo de la valla?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "The council has been backing away from its original promise.",
+          "es": "El ayuntamiento lleva un tiempo distanciándose de su promesa inicial."
+        },
+        "negative": {
+          "en": "The buyers haven't been backing away from large orders lately.",
+          "es": "Últimamente los compradores no han estado evitando los pedidos grandes."
+        },
+        "question": {
+          "en": "Have investors been backing away from the project?",
+          "es": "¿Han ido distanciándose los inversores del proyecto?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "Luis backed away from the edge.",
+          "es": "Luis retrocedió para alejarse del borde."
+        },
+        "negative": {
+          "en": "I didn't back away when the door opened.",
+          "es": "No retrocedí cuando se abrió la puerta."
+        },
+        "question": {
+          "en": "Did the group back away to let her through?",
+          "es": "¿Retrocedió el grupo para dejarla pasar?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "She was backing away when I took the photo.",
+          "es": "Estaba retrocediendo cuando hice la foto."
+        },
+        "negative": {
+          "en": "The dancers weren't backing away from each other.",
+          "es": "Los bailarines no se estaban alejando el uno del otro."
+        },
+        "question": {
+          "en": "Were you backing away to make room?",
+          "es": "¿Estabas retrocediendo para dejar espacio?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The visitors had backed away before the doors opened.",
+          "es": "Los visitantes habían retrocedido antes de que se abrieran las puertas."
+        },
+        "negative": {
+          "en": "The sponsor hadn't backed away from the agreement at that point.",
+          "es": "En aquel momento el patrocinador aún no se había distanciado del acuerdo."
+        },
+        "question": {
+          "en": "Had Ana backed away far enough to see the whole mural?",
+          "es": "¿Había retrocedido Ana lo suficiente para ver el mural entero?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "The board had been backing away from the merger for weeks before the vote.",
+          "es": "La junta llevaba semanas distanciándose de la fusión antes de la votación."
+        },
+        "negative": {
+          "en": "Until March, customers hadn't been backing away from annual contracts.",
+          "es": "Hasta marzo, los clientes no habían estado mostrando reticencia a los contratos anuales."
+        },
+        "question": {
+          "en": "Had suppliers been backing away from the deal before the delay?",
+          "es": "¿Se habían ido distanciando los proveedores del acuerdo antes del retraso?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I'll back away so you can open the door.",
+          "es": "Retrocederé para que puedas abrir la puerta."
+        },
+        "negative": {
+          "en": "The team won't back away from its commitment.",
+          "es": "El equipo no se distanciará de su compromiso."
+        },
+        "question": {
+          "en": "Will the dog back away if we give it space?",
+          "es": "¿Se alejará el perro si le dejamos espacio?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "During the shot, I'll be backing away slowly.",
+          "es": "Durante la toma estaré retrocediendo despacio."
+        },
+        "negative": {
+          "en": "During this scene, the actors won't be backing away from the camera.",
+          "es": "Durante esta escena los actores no estarán alejándose de la cámara."
+        },
+        "question": {
+          "en": "Will you be backing away as I walk towards you?",
+          "es": "¿Estarás retrocediendo mientras camino hacia ti?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the final frame, the actor will have backed away from the window.",
+          "es": "Para el último fotograma el actor se habrá apartado de la ventana."
+        },
+        "negative": {
+          "en": "By then, we won't have backed away far enough to see the roof.",
+          "es": "Para entonces no habremos retrocedido lo suficiente para ver el tejado."
+        },
+        "question": {
+          "en": "Will the crowd have backed away before filming begins?",
+          "es": "¿Se habrá apartado la gente antes de que empiece el rodaje?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By June, investors will have been backing away from that market for a year.",
+          "es": "En junio hará un año que los inversores se van retirando de ese mercado."
+        },
+        "negative": {
+          "en": "By the vote, the party won't have been backing away from that promise for long.",
+          "es": "Cuando se vote, hará poco que el partido habrá empezado a distanciarse de esa promesa."
+        },
+        "question": {
+          "en": "By December, will retailers have been backing away from cash payments for a full year?",
+          "es": "¿En diciembre hará ya un año que los comercios se van alejando del pago en efectivo?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "verb": "back down",
+    "day": 3,
+    "ipa": "/bæk ˈdaʊn/",
+    "meaning": "ceder o retirar una exigencia",
+    "forms": [
+      "back",
+      "backed",
+      "backed"
+    ],
+    "level": "B2 orientativo según acepción",
+    "category": "Movimiento, negociación y trabajo",
+    "use": "The seller backs down on the fee. El vendedor cede en la tarifa. Piensa en una postura que cambia, aunque nadie se mueva.",
+    "error": "No traduzcas toda marcha atrás física como back down. En una negociación identifica primero la exigencia.",
+    "related": "yield; give way",
+    "class": "Intransitivo. On u over puede introducir el punto en disputa.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "Eva backs down when the figures prove her wrong.",
+          "es": "Eva cede cuando las cifras demuestran que se equivoca."
+        },
+        "negative": {
+          "en": "I don't back down just because someone raises their voice.",
+          "es": "No cedo solo porque alguien levante la voz."
+        },
+        "question": {
+          "en": "Does the supplier usually back down on delivery fees?",
+          "es": "¿Suele ceder el proveedor en los gastos de envío?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The manager is backing down on the deadline.",
+          "es": "La directora está cediendo con el plazo."
+        },
+        "negative": {
+          "en": "We're not backing down on accessibility.",
+          "es": "No estamos cediendo en materia de accesibilidad."
+        },
+        "question": {
+          "en": "Is the landlord backing down over the rent increase?",
+          "es": "¿Está dando marcha atrás el casero con la subida del alquiler?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "The client has backed down on the cancellation fee.",
+          "es": "El cliente ha cedido en lo relativo al cargo por cancelación."
+        },
+        "negative": {
+          "en": "The union hasn't backed down yet.",
+          "es": "El sindicato aún no ha cedido."
+        },
+        "question": {
+          "en": "Have both sides backed down on any points?",
+          "es": "¿Han cedido ambas partes en algún punto?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "We've been backing down on small details all morning.",
+          "es": "Llevamos toda la mañana cediendo en pequeños detalles."
+        },
+        "negative": {
+          "en": "They haven't been backing down as often lately.",
+          "es": "Últimamente no han estado cediendo tan a menudo."
+        },
+        "question": {
+          "en": "Have you been backing down just to keep the peace?",
+          "es": "¿Has estado cediendo solo para mantener la paz?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "The director backed down after seeing the survey.",
+          "es": "La directora cedió tras ver la encuesta."
+        },
+        "negative": {
+          "en": "I didn't back down on the price.",
+          "es": "No cedí en el precio."
+        },
+        "question": {
+          "en": "Did the retailer back down after your complaint?",
+          "es": "¿Cedió el comercio después de tu reclamación?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "The two sides were backing down on some demands when talks stopped.",
+          "es": "Ambas partes estaban cediendo en algunas exigencias cuando se interrumpieron las conversaciones."
+        },
+        "negative": {
+          "en": "Marta wasn't backing down; she was asking for evidence.",
+          "es": "Marta no estaba cediendo. Estaba pidiendo pruebas."
+        },
+        "question": {
+          "en": "Were the organisers backing down on their original conditions?",
+          "es": "¿Estaban cediendo los organizadores en sus condiciones iniciales?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The seller had backed down before we made a second offer.",
+          "es": "El vendedor había cedido antes de que hiciéramos una segunda oferta."
+        },
+        "negative": {
+          "en": "Neither side had backed down when the session ended.",
+          "es": "Ninguna de las partes había cedido cuando terminó la sesión."
+        },
+        "question": {
+          "en": "Had they backed down on the minimum order by then?",
+          "es": "¿Habían cedido ya en el pedido mínimo?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "Before the review, sales staff had been backing down on fees whenever customers complained.",
+          "es": "Antes de la revisión, el personal de ventas llevaba tiempo cediendo con las tarifas cada vez que los clientes se quejaban."
+        },
+        "negative": {
+          "en": "Until that meeting, she hadn't been backing down on price in negotiations.",
+          "es": "Hasta aquella reunión, ella no había estado cediendo en el precio durante las negociaciones."
+        },
+        "question": {
+          "en": "Had you been backing down too often before your mentor stepped in?",
+          "es": "¿Habías estado cediendo con demasiada frecuencia antes de que interviniera tu mentor?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I'll back down if the evidence supports your view.",
+          "es": "Cederé si las pruebas respaldan tu postura."
+        },
+        "negative": {
+          "en": "The team won't back down on safety.",
+          "es": "El equipo no cederá en seguridad."
+        },
+        "question": {
+          "en": "Will the buyer back down on the discount?",
+          "es": "¿Cederá el comprador con el descuento?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At tomorrow's talks, we'll be backing down on fees to secure a longer contract.",
+          "es": "En las conversaciones de mañana cederemos en las tarifas para conseguir un contrato más largo."
+        },
+        "negative": {
+          "en": "We won't be backing down on quality during those talks.",
+          "es": "No vamos a ceder en calidad durante esas conversaciones."
+        },
+        "question": {
+          "en": "Will the council be backing down on parking charges at the meeting?",
+          "es": "¿Va a dar marcha atrás el ayuntamiento en las tarifas de aparcamiento en la reunión?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By Friday, the company will have backed down on at least one demand.",
+          "es": "Para el viernes, la empresa habrá cedido en al menos una exigencia."
+        },
+        "negative": {
+          "en": "Even after three meetings, we won't have backed down on the warranty.",
+          "es": "Ni siquiera después de tres reuniones habremos cedido en la garantía."
+        },
+        "question": {
+          "en": "Will both parties have backed down enough to sign by noon?",
+          "es": "¿Habrán cedido ambas partes lo suficiente para firmar antes del mediodía?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By July, we will have been backing down on prices for six months to keep that account.",
+          "es": "En julio llevaremos seis meses cediendo en los precios para conservar esa cuenta."
+        },
+        "negative": {
+          "en": "By the review, we won't have been backing down on fees for long enough to judge the effect.",
+          "es": "Cuando llegue la revisión, no llevaremos suficiente tiempo cediendo en las tarifas como para valorar el efecto."
+        },
+        "question": {
+          "en": "By next week, will you have been backing down on a different issue every day for a month?",
+          "es": "¿La semana que viene llevarás un mes cediendo cada día en un asunto distinto?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "verb": "back up",
+    "day": 3,
+    "ipa": "/bæk ˈʌp/",
+    "meaning": "hacer una copia de seguridad; corroborar; apoyar; dar marcha atrás",
+    "forms": [
+      "back",
+      "backed",
+      "backed"
+    ],
+    "level": "A2–B2 orientativo según acepción",
+    "category": "Movimiento, negociación y trabajo",
+    "use": "Back up the file → Back it up. Haz una copia del archivo. The receipts back up the figures. Los recibos respaldan las cifras. Mira qué recibe la acción antes de traducir.",
+    "error": "No digas back up it. El verbo se escribe en dos palabras. El sustantivo backup designa una copia.",
+    "related": "make a backup; support; corroborate; reverse",
+    "class": "Transitivo separable al copiar, apoyar o corroborar. Intransitivo al retroceder un vehículo.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "I back up my lesson plans every Friday.",
+          "es": "Hago una copia de seguridad de mis planes de clase todos los viernes."
+        },
+        "negative": {
+          "en": "The survey doesn't back up that claim.",
+          "es": "La encuesta no respalda esa afirmación."
+        },
+        "question": {
+          "en": "Do you back up your files before an update?",
+          "es": "¿Haces una copia de seguridad de tus archivos antes de una actualización?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The server is backing up the files now.",
+          "es": "El servidor está haciendo una copia de seguridad de los archivos."
+        },
+        "negative": {
+          "en": "I'm not backing up the video folder today.",
+          "es": "Hoy no estoy haciendo copia de seguridad de la carpeta de vídeos."
+        },
+        "question": {
+          "en": "Is the witness backing up your account?",
+          "es": "¿Está corroborando el testigo tu versión?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "We've backed up the shared drive.",
+          "es": "Hemos hecho una copia de seguridad de la unidad compartida."
+        },
+        "negative": {
+          "en": "She hasn't backed up her argument with figures.",
+          "es": "No ha respaldado su argumento con cifras."
+        },
+        "question": {
+          "en": "Have you backed them up yet?",
+          "es": "¿Ya has hecho una copia de seguridad de esos archivos?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "The system has been backing up files since midnight.",
+          "es": "El sistema lleva haciendo copias de seguridad de archivos desde medianoche."
+        },
+        "negative": {
+          "en": "I haven't been backing up my photos regularly.",
+          "es": "No he estado haciendo copias de mis fotos con regularidad."
+        },
+        "question": {
+          "en": "Have instructors been backing up their materials locally?",
+          "es": "¿Han estado haciendo los docentes copias locales de sus materiales?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "Ana backed up her spreadsheet before changing the formulas.",
+          "es": "Ana hizo una copia de la hoja de cálculo antes de cambiar las fórmulas."
+        },
+        "negative": {
+          "en": "The receipts didn't back up his estimate.",
+          "es": "Los recibos no respaldaban su estimación."
+        },
+        "question": {
+          "en": "Did the technician back it up yesterday?",
+          "es": "¿Hizo ayer el técnico una copia de seguridad?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "We were backing up the archive when the power failed.",
+          "es": "Estábamos haciendo una copia de seguridad del archivo cuando se fue la luz."
+        },
+        "negative": {
+          "en": "He wasn't backing up his colleague's story.",
+          "es": "No estaba corroborando la versión de su compañero."
+        },
+        "question": {
+          "en": "Were you backing up the laptops during the break?",
+          "es": "¿Estabas haciendo copias de seguridad de los portátiles durante la pausa?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The tutor had backed up the marks before the laptop broke.",
+          "es": "La tutora había hecho una copia de las notas antes de que se averiara el portátil."
+        },
+        "negative": {
+          "en": "I hadn't backed up those recordings before I lost my phone.",
+          "es": "No había hecho una copia de esas grabaciones antes de perder el móvil."
+        },
+        "question": {
+          "en": "Had the evidence backed up your initial conclusion?",
+          "es": "¿Habían respaldado las pruebas tu conclusión inicial?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "The software had been backing up the archive for hours when the alarm sounded.",
+          "es": "El programa llevaba horas copiando el archivo cuando sonó la alarma."
+        },
+        "negative": {
+          "en": "Before the change, we hadn't been backing up the test database at all.",
+          "es": "Antes del cambio no estábamos haciendo ninguna copia de seguridad de la base de datos de pruebas."
+        },
+        "question": {
+          "en": "Had the team been backing up those invoices every week?",
+          "es": "¿Había estado haciendo el equipo copias de esas facturas todas las semanas?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I'll back up the workbook before the demonstration.",
+          "es": "Haré una copia del libro de cálculo antes de la demostración."
+        },
+        "negative": {
+          "en": "Guesswork won't back up a claim like that.",
+          "es": "Las conjeturas no respaldarán una afirmación así."
+        },
+        "question": {
+          "en": "Will you back me up at the meeting?",
+          "es": "¿Me apoyarás en la reunión?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At ten, the server will be backing up the course library.",
+          "es": "A las diez el servidor estará haciendo una copia de la biblioteca del curso."
+        },
+        "negative": {
+          "en": "During the exam, we won't be backing up the laptops.",
+          "es": "Durante el examen no estaremos haciendo copias de los portátiles."
+        },
+        "question": {
+          "en": "Will it be backing up the videos while we teach?",
+          "es": "¿Estará haciendo una copia de los vídeos mientras damos clase?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By lunchtime, I will have backed up all five folders.",
+          "es": "Para la hora de comer habré hecho copias de las cinco carpetas."
+        },
+        "negative": {
+          "en": "By nine, the system won't have backed up the whole archive yet.",
+          "es": "A las nueve el sistema todavía no habrá terminado de copiar todo el archivo."
+        },
+        "question": {
+          "en": "Will you have backed up the results before the move?",
+          "es": "¿Habrás hecho una copia de los resultados antes de la mudanza?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By noon, the server will have been backing up the archive for six hours.",
+          "es": "Al mediodía el servidor llevará seis horas haciendo una copia del archivo."
+        },
+        "negative": {
+          "en": "At ten, it won't have been backing up files for an hour yet.",
+          "es": "A las diez todavía no llevará una hora copiando archivos."
+        },
+        "question": {
+          "en": "By June, will you have been backing up the centre's files for a year?",
+          "es": "¿En junio llevarás un año haciendo copias de los archivos del centro?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "verb": "bail out",
+    "day": 3,
+    "ipa": "/beɪl ˈaʊt/",
+    "meaning": "rescatar económicamente; sacar de un apuro; achicar agua; abandonar un proyecto",
+    "forms": [
+      "bail",
+      "bailed",
+      "bailed"
+    ],
+    "level": "B2 orientativo según acepción",
+    "category": "Movimiento, negociación y trabajo",
+    "use": "An investor bailed the shop out. Un inversor rescató a la tienda. En una barca inundada, bail out the boat significa achicar agua de la barca. En el contexto judicial también puede aludir a conseguir la libertad bajo fianza.",
+    "error": "Bail them out significa rescatarlos. Bail out of the deal significa retirarse del trato. Observa si hay objeto o aparece of.",
+    "related": "rescue; get somebody out of trouble; withdraw",
+    "class": "Transitivo separable en rescatar y achicar. Intransitivo en bail out of a project, retirarse de un proyecto.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "The parent company bails out its smaller branches when they run short of cash.",
+          "es": "La empresa matriz rescata a sus sucursales pequeñas cuando les falta liquidez."
+        },
+        "negative": {
+          "en": "We don't bail out every business that asks.",
+          "es": "No rescatamos a todas las empresas que lo piden."
+        },
+        "question": {
+          "en": "Does the fund bail out local firms?",
+          "es": "¿Rescata el fondo a empresas locales?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "A local investor is bailing out the theatre.",
+          "es": "Un inversor local está rescatando económicamente al teatro."
+        },
+        "negative": {
+          "en": "We aren't bailing out the whole group.",
+          "es": "No estamos rescatando a todo el grupo."
+        },
+        "question": {
+          "en": "Are the owners bailing out the club themselves?",
+          "es": "¿Están rescatando los propietarios al club con sus propios recursos?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "Her brother has bailed her out again.",
+          "es": "Su hermano la ha sacado de un apuro otra vez."
+        },
+        "negative": {
+          "en": "The bank hasn't bailed out the airline.",
+          "es": "El banco no ha rescatado a la aerolínea."
+        },
+        "question": {
+          "en": "Have any donors bailed them out?",
+          "es": "¿Los ha sacado del apuro algún donante?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "The founders have been bailing out the company with their savings.",
+          "es": "Los fundadores llevan tiempo rescatando a la empresa con sus ahorros."
+        },
+        "negative": {
+          "en": "I haven't been bailing him out every time a bill arrives.",
+          "es": "No he estado sacándolo del apuro cada vez que llega una factura."
+        },
+        "question": {
+          "en": "Have the sponsors been bailing out the festival year after year?",
+          "es": "¿Han estado rescatando los patrocinadores al festival año tras año?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "A grant bailed out the museum last winter.",
+          "es": "Una subvención salvó al museo el invierno pasado."
+        },
+        "negative": {
+          "en": "My parents didn't bail me out that time.",
+          "es": "Mis padres no me sacaron del apuro aquella vez."
+        },
+        "question": {
+          "en": "Did the partners bail out the shop?",
+          "es": "¿Rescataron los socios a la tienda?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "The owners were bailing out their hotel when another bill arrived.",
+          "es": "Los propietarios estaban rescatando su hotel cuando llegó otra factura."
+        },
+        "negative": {
+          "en": "The charity wasn't bailing out the landlord.",
+          "es": "La organización benéfica no estaba rescatando económicamente al casero."
+        },
+        "question": {
+          "en": "Were volunteers bailing out the boat when the rain stopped?",
+          "es": "¿Estaban achicando agua de la barca los voluntarios cuando dejó de llover?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The board had bailed out the branch before the accounts were published.",
+          "es": "La junta había rescatado a la sucursal antes de que se publicaran las cuentas."
+        },
+        "negative": {
+          "en": "Nobody had bailed us out when the deadline passed.",
+          "es": "Nadie nos había sacado del apuro cuando venció el plazo."
+        },
+        "question": {
+          "en": "Had the council bailed out the venue before the tour began?",
+          "es": "¿Había rescatado el ayuntamiento al local antes de que comenzara la gira?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "They had been bailing out the boat for an hour before help arrived.",
+          "es": "Llevaban una hora achicando agua de la barca cuando llegó ayuda."
+        },
+        "negative": {
+          "en": "Until that winter, the family hadn't been bailing out the shop regularly.",
+          "es": "Hasta aquel invierno la familia no había estado rescatando a la tienda de forma habitual."
+        },
+        "question": {
+          "en": "Had investors been bailing out the airline before the merger?",
+          "es": "¿Habían estado rescatando los inversores a la aerolínea antes de la fusión?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "The fund will bail out the centre if it runs out of cash.",
+          "es": "El fondo rescatará al centro si se queda sin efectivo."
+        },
+        "negative": {
+          "en": "I won't bail you out again.",
+          "es": "No volveré a sacarte del apuro."
+        },
+        "question": {
+          "en": "Will the sponsors bail out the event?",
+          "es": "¿Rescatarán los patrocinadores al evento?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "This afternoon the crew will be bailing out the flooded boat.",
+          "es": "Esta tarde la tripulación estará achicando agua de la barca inundada."
+        },
+        "negative": {
+          "en": "Next season we won't be bailing out clubs that overspend.",
+          "es": "La próxima temporada no vamos a rescatar a los clubes que gasten de más."
+        },
+        "question": {
+          "en": "Will the new owners be bailing out the firm in stages?",
+          "es": "¿Van a rescatar los nuevos propietarios a la empresa por etapas?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By May, the fund will have bailed out three cinemas.",
+          "es": "En mayo el fondo habrá rescatado a tres cines."
+        },
+        "negative": {
+          "en": "By Friday, the investors won't have bailed out every branch yet.",
+          "es": "El viernes los inversores aún no habrán rescatado a todas las sucursales."
+        },
+        "question": {
+          "en": "Will the bank have bailed out the chain before payday?",
+          "es": "¿Habrá rescatado el banco a la cadena antes del día de pago?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By sunset, the crew will have been bailing out the boat for hours.",
+          "es": "Al ponerse el sol, la tripulación llevará horas achicando agua de la barca."
+        },
+        "negative": {
+          "en": "At noon, we won't have been bailing out the boat long enough to see much difference.",
+          "es": "Al mediodía no llevaremos suficiente tiempo achicando agua de la barca para notar mucha diferencia."
+        },
+        "question": {
+          "en": "By April, will the owners have been bailing out the business every month for a year?",
+          "es": "¿En abril llevarán los propietarios un año rescatando al negocio cada mes?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "verb": "bang on",
+    "day": 3,
+    "ipa": "/bæŋ ˈɒn/",
+    "meaning": "hablar de algo hasta resultar pesado o repetitivo",
+    "forms": [
+      "bang",
+      "banged",
+      "banged"
+    ],
+    "level": "B2–C1 orientativo según acepción",
+    "category": "Movimiento, negociación y trabajo",
+    "use": "He bangs on about parking. Da la lata con el aparcamiento. La expresión transmite el juicio de quien habla. En un acta profesional escribe He kept returning to the subject of parking si quieres describir la repetición sin esa carga.",
+    "error": "No confundas bang on about the door (hablar pesadamente sobre la puerta) con bang on the door (aporrear la puerta).",
+    "related": "go on and on about; keep talking about",
+    "class": "Intransitivo. About introduce el tema. Uso coloquial, especialmente británico.",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "He bangs on about parking at every staff meeting.",
+          "es": "Se pasa todas las reuniones de personal dando la lata con el aparcamiento."
+        },
+        "negative": {
+          "en": "Eva doesn't bang on about her sales figures.",
+          "es": "Eva no da la lata hablando de sus cifras de ventas."
+        },
+        "question": {
+          "en": "Does the coach bang on about punctuality?",
+          "es": "¿Da la lata el entrenador con la puntualidad?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "They're banging on about the new logo again.",
+          "es": "Ya están otra vez dando la lata con el nuevo logotipo."
+        },
+        "negative": {
+          "en": "I'm not banging on about the colour; I'm asking which file to use.",
+          "es": "No estoy dando la lata con el color. Pregunto qué archivo hay que usar."
+        },
+        "question": {
+          "en": "Is he still banging on about last year's award?",
+          "es": "¿Sigue dando la lata con el premio del año pasado?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "You've banged on about that printer all morning.",
+          "es": "Llevas toda la mañana dando la lata con esa impresora."
+        },
+        "negative": {
+          "en": "I haven't banged on about the delay today.",
+          "es": "Hoy no he dado la lata con el retraso."
+        },
+        "question": {
+          "en": "Has she banged on about the seating plan again?",
+          "es": "¿Ha vuelto a dar la lata con la distribución de los asientos?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "The presenter has been banging on about his first job for twenty minutes.",
+          "es": "El ponente lleva veinte minutos dando la lata con su primer empleo."
+        },
+        "negative": {
+          "en": "We haven't been banging on about prices all day.",
+          "es": "No llevamos todo el día dando la lata con los precios."
+        },
+        "question": {
+          "en": "Have I been banging on about this for too long?",
+          "es": "¿Llevo demasiado tiempo dándote la lata con esto?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "My uncle banged on about his new phone throughout lunch.",
+          "es": "Mi tío se pasó la comida dando la lata con su móvil nuevo."
+        },
+        "negative": {
+          "en": "The speaker didn't bang on about the rules.",
+          "es": "El ponente no dio la lata con las normas."
+        },
+        "question": {
+          "en": "Did I bang on about my interview yesterday?",
+          "es": "¿Di ayer la lata hablando de mi entrevista?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "I was banging on about fonts when I noticed the time.",
+          "es": "Estaba dando la lata con las tipografías cuando vi la hora."
+        },
+        "negative": {
+          "en": "She wasn't banging on about sales; she was answering a question.",
+          "es": "No estaba dando la lata con las ventas. Estaba respondiendo a una pregunta."
+        },
+        "question": {
+          "en": "Were they banging on about the budget again?",
+          "es": "¿Estaban dando la lata otra vez con el presupuesto?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "Before the break, the host had banged on about the sponsor for half an hour.",
+          "es": "Antes de la pausa, el presentador se había pasado media hora dando la lata con el patrocinador."
+        },
+        "negative": {
+          "en": "I hadn't banged on about the timetable before she changed the subject.",
+          "es": "No había dado la lata con el horario antes de que ella cambiara de tema."
+        },
+        "question": {
+          "en": "Had he banged on about the same issue at the previous meeting?",
+          "es": "¿Había dado la lata con el mismo asunto en la reunión anterior?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "She had been banging on about the parking spaces for ages when the chair stepped in.",
+          "es": "Llevaba un buen rato dando la lata con las plazas de aparcamiento cuando intervino la presidenta."
+        },
+        "negative": {
+          "en": "We hadn't been banging on about it for long when the timer rang.",
+          "es": "Llevábamos poco tiempo dando la lata con el tema cuando sonó el temporizador."
+        },
+        "question": {
+          "en": "Had you been banging on about that match before I arrived?",
+          "es": "¿Habías estado dando la lata con ese partido antes de que yo llegara?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "He'll bang on about the missed goal all evening.",
+          "es": "Se pasará toda la tarde dando la lata con el gol fallado."
+        },
+        "negative": {
+          "en": "I won't bang on about my trip.",
+          "es": "No te daré la lata con mi viaje."
+        },
+        "question": {
+          "en": "Will they bang on about their new office again?",
+          "es": "¿Volverán a dar la lata con su nueva oficina?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At lunch, he'll be banging on about his new bike.",
+          "es": "A la hora de comer estará dando la lata con su bici nueva."
+        },
+        "negative": {
+          "en": "At tomorrow's meeting, I won't be banging on about the printer.",
+          "es": "En la reunión de mañana no estaré dando la lata con la impresora."
+        },
+        "question": {
+          "en": "Will she be banging on about those targets all afternoon?",
+          "es": "¿Va a pasarse toda la tarde dando la lata con esos objetivos?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the end of the show, he'll have banged on about that film three times.",
+          "es": "Para cuando acabe el programa, ya habrá dado la lata tres veces con esa película."
+        },
+        "negative": {
+          "en": "By ten, I won't have banged on about every slide; there are fifty of them.",
+          "es": "A las diez no habré dado la lata con todas las diapositivas. Hay cincuenta."
+        },
+        "question": {
+          "en": "Will he have banged on about every mistake by the time we leave?",
+          "es": "¿Habrá dado la lata con todos los errores para cuando nos vayamos?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By lunch, he'll have been banging on about the referee for two hours.",
+          "es": "A la hora de comer llevará dos horas dando la lata con el árbitro."
+        },
+        "negative": {
+          "en": "At noon, I won't have been banging on about it for an hour; our meeting starts at eleven fifty.",
+          "es": "A mediodía no llevaré una hora dando la lata con el tema. La reunión empieza a las doce menos diez."
+        },
+        "question": {
+          "en": "By Friday, will they have been banging on about that award for a whole month?",
+          "es": "¿El viernes llevarán un mes entero dando la lata con ese premio?"
+        }
+      }
+    ]
+  }
+]

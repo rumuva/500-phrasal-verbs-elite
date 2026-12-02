@@ -142,8 +142,54 @@
           "evaluacion": 5
         }
       ],
-      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 3.",
-      "preguntas": []
+      "objetivo": "Distinguir cinco acciones y pedir una copia de seguridad con el pronombre adecuado.",
+      "preguntas": [
+        {
+          "enunciado": "¿Qué le pides a un compañero que haga una copia de un archivo ya mencionado?",
+          "opciones": [
+            "Back it away.",
+            "Back it up.",
+            "Back down it."
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Un proveedor acepta retirar una tarifa tras negociar. ¿Qué expresión describe la concesión?",
+          "opciones": [
+            "back down",
+            "back away from the camera",
+            "bang on about the fee"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "¿Qué frase indica que unos inversores ayudaron económicamente a una empresa?",
+          "opciones": [
+            "They bailed out of the deal.",
+            "They backed away from the firm.",
+            "They bailed the firm out."
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "Elige la descripción neutral para un acta cuando alguien volvió varias veces al tema de los precios.",
+          "opciones": [
+            "She bailed the prices out.",
+            "She kept returning to the subject of prices.",
+            "She backed the prices away."
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "¿Qué instrucción le pide a una persona que retroceda físicamente desde la pantalla?",
+          "opciones": [
+            "Back away from the screen.",
+            "Back up the screen settings.",
+            "Back down on the price."
+          ],
+          "correcta": 0
+        }
+      ]
     },
     {
       "id": "U04",
